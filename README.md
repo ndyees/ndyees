@@ -1,11 +1,11 @@
-# <img src="https://api.iconify.design/lucide/terminal.svg?color=%237aa2f7" width="26" height="26" alt="" /> Hi there, I'm [Nama Kamu]
+# <img src="https://api.iconify.design/lucide/terminal.svg?color=%237aa2f7" width="26" height="26" alt="" /> Hi there, I'm Sandi
 
 **Fullstack Web Developer** & **SOC Analyst** — building resilient, scalable web applications and defending infrastructure through continuous threat monitoring and incident response.
 
 - <img src="https://api.iconify.design/lucide/code.svg?color=%237aa2f7" width="16" height="16" alt="" /> **Build:** End-to-end web development with a *secure-by-design* architecture.
 - <img src="https://api.iconify.design/lucide/shield.svg?color=%239ece6a" width="16" height="16" alt="" /> **Defend:** Real-time log analysis, SIEM monitoring, triage, and incident response.
 - <img src="https://api.iconify.design/lucide/search.svg?color=%23bb9af7" width="16" height="16" alt="" /> **Hunt & Automate:** Threat hunting, vulnerability assessment, and SOAR/scripting automation.
-- <img src="https://api.iconify.design/lucide/mail.svg?color=%23e0af68" width="16" height="16" alt="" /> **Reach me:** [LinkedIn](https://linkedin.com/in/ndyees) • [Portfolio](https://ndyees.dev) • `emailkamu@domain.com`
+- <img src="https://api.iconify.design/lucide/mail.svg?color=%23e0af68" width="16" height="16" alt="" /> **Reach me:** [LinkedIn](https://linkedin.com/in/sandi-riandi) • [Portfolio](https://ndyees.dev) • `emailkamu@domain.com`
 
 ---
 
