@@ -213,11 +213,6 @@ def build_hologram_svg(frames):
     <path d="M 16 36 L 16 16 L 36 16 M {WIDTH - 36} 16 L {WIDTH - 16} 16 L {WIDTH - 16} 36 M 16 {HEIGHT - 36} L 16 {HEIGHT - 16} L 36 {HEIGHT - 16} M {WIDTH - 36} {HEIGHT - 16} L {WIDTH - 16} {HEIGHT - 16} L {WIDTH - 16} {HEIGHT - 36}" fill="none" stroke="#7dcfff" stroke-width="2" opacity="0.85" />
 
     <circle cx="34" cy="32" r="3.5" fill="#f7768e" class="blink" />
-    <text x="44" y="36" class="hud-meta" fill="#c0caf5">HOLOGRAM FEED // 05 FRAMES</text>
-    <text x="{WIDTH - 30}" y="36" text-anchor="end" class="hud-meta" fill="#7dcfff">SYS.STATUS: ONLINE</text>
-
-    <text x="30" y="{HEIGHT - 42}" class="hud-title" fill="#c0caf5">NDYEES</text>
-    <text x="32" y="{HEIGHT - 22}" class="hud-sub" fill="#7dcfff">FULLSTACK WEB DEVELOPER  |  SOC ANALYST</text>
   </g>
   <rect x="0.5" y="0.5" width="{WIDTH - 1}" height="{HEIGHT - 1}" rx="12" fill="none" stroke="#7aa2f7" stroke-opacity="0.45" />
 </svg>'''
