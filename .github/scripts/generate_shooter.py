@@ -23,7 +23,7 @@ query($login: String!) {
 """
 
 
-def fetch_contributions():
+def fetch_butions():
     payload = json.dumps({"query": QUERY, "variables": {"login": USERNAME}}).encode("utf-8")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -176,8 +176,6 @@ def build_svg(weeks):
     {" ".join(css)}
   </style>
   <rect width="100%" height="100%" rx="12" fill="#1a1b26" stroke="#292e42" stroke-width="1" />
-  <text x="{pad_x}" y="21" class="hud" fill="#7aa2f7">CONTRIBUTION DEFENSE // @{USERNAME}</text>
-  <text x="{width - pad_x}" y="21" text-anchor="end" class="hud" fill="#9ece6a">ACTIVE TARGETS: {total_targets}</text>
   {"".join(cells_svg)}
   {"".join(lasers_svg)}
   <g class="ship">
