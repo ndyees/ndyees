@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 130" width="800" height="130">
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="800" height="130" rx="12" />
+    </clipPath>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#0d1117" opacity="0.32" />
+    </pattern>
+
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7dcfff" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="gridGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.28" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 3px;
+    }
+    .sub {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+    .beam {
+      animation: scanSweep 3.8s linear infinite;
+    }
+    .holo-main {
+      animation: holoFlicker 5s infinite;
+    }
+    .glitch-cyan {
+      animation: glitchShiftA 4.2s infinite;
+    }
+    .glitch-magenta {
+      animation: glitchShiftB 4.2s infinite;
+    }
+
+    @keyframes scanSweep {
+      0% { transform: translateY(-40px); }
+      100% { transform: translateY(170px); }
+    }
+    @keyframes holoFlicker {
+      0%, 92%, 96%, 100% { opacity: 1; }
+      93%, 95% { opacity: 0.65; }
+    }
+    @keyframes glitchShiftA {
+      0%, 86%, 91%, 100% { opacity: 0; transform: translate(0, 0); }
+      87% { opacity: 0.85; transform: translate(-5px, -1px); }
+      89% { opacity: 0.85; transform: translate(4px, 1px); }
+    }
+    @keyframes glitchShiftB {
+      0%, 86%, 91%, 100% { opacity: 0; transform: translate(0, 0); }
+      88% { opacity: 0.85; transform: translate(5px, 1px); }
+      90% { opacity: 0.85; transform: translate(-4px, -1px); }
+    }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    
+    <rect width="800" height="130" fill="#1a1b26" />
+
+    
+    <g stroke="url(#gridGlow)" stroke-width="1">
+      <line x1="0" y1="88" x2="800" y2="88" />
+      <line x1="0" y1="102" x2="800" y2="102" />
+      <line x1="0" y1="118" x2="800" y2="118" />
+      <line x1="200" y1="88" x2="80" y2="130" />
+      <line x1="300" y1="88" x2="240" y2="130" />
+      <line x1="400" y1="88" x2="400" y2="130" />
+      <line x1="500" y1="88" x2="560" y2="130" />
+      <line x1="600" y1="88" x2="720" y2="130" />
+    </g>
+
+    
+    <text x="400" y="56" text-anchor="middle" class="title glitch-cyan" fill="#7dcfff">THANKS FOR VISITING</text>
+    <text x="400" y="56" text-anchor="middle" class="title glitch-magenta" fill="#f7768e">THANKS FOR VISITING</text>
+    <text x="400" y="56" text-anchor="middle" class="title holo-main" fill="#c0caf5">THANKS FOR VISITING</text>
+
+    
+    <text x="400" y="78" text-anchor="middle" class="sub" fill="#7dcfff">BUILD SECURE  •  MONITOR CONTINUOUSLY  •  DEFEND PROACTIVELY</text>
+
+    
+    <rect width="800" height="130" fill="url(#scanlines)" />
+    <rect class="beam" x="0" y="0" width="800" height="36" fill="url(#beamGrad)" />
+
+    
+    <path d="M 14 32 L 14 14 L 32 14 M 768 14 L 786 14 L 786 32 M 14 98 L 14 116 L 32 116 M 768 116 L 786 116 L 786 98" fill="none" stroke="#7dcfff" stroke-width="2" opacity="0.85" />
+  </g>
+
+  
+  <rect x="0.5" y="0.5" width="799" height="129" rx="12" fill="none" stroke="#7aa2f7" stroke-opacity="0.45" />
+</svg>
