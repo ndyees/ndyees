@@ -209,7 +209,6 @@ def build_hologram_svg(frames):
     <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#scanlines)" />
     <rect class="beam" x="0" y="0" width="{WIDTH}" height="46" fill="url(#beamGrad)" />
     <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#vignette)" />
-
     <path d="M 16 36 L 16 16 L 36 16 M {WIDTH - 36} 16 L {WIDTH - 16} 16 L {WIDTH - 16} 36 M 16 {HEIGHT - 36} L 16 {HEIGHT - 16} L 36 {HEIGHT - 16} M {WIDTH - 36} {HEIGHT - 16} L {WIDTH - 16} {HEIGHT - 16} L {WIDTH - 16} {HEIGHT - 36}" fill="none" stroke="#7dcfff" stroke-width="2" opacity="0.85" />
   </g>
   <rect x="0.5" y="0.5" width="{WIDTH - 1}" height="{HEIGHT - 1}" rx="12" fill="none" stroke="#7aa2f7" stroke-opacity="0.45" />
