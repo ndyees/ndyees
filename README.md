@@ -149,10 +149,18 @@
   <a href="https://tiktok.com/@sundaay03" target="_blank">
     <img src="https://img.shields.io/static/v1?label=%20&message=%40sundaay03&color=010101&labelColor=555555&logo=tiktok&logoColor=white&style=for-the-badge" alt="TikTok" />
   </a>
+  <a href="https://discord.com/users/1391349304328982539" target="_blank">
+    <img src="https://img.shields.io/static/v1?label=%20&message=nday.ye&color=5865F2&labelColor=555555&logo=discord&logoColor=white&style=for-the-badge" alt="Discord" />
+  </a>
   <a href="https://wa.me/62895401561803" target="_blank">
     <img src="https://img.shields.io/static/v1?label=%20&message=%2B62%20895-4015-61803&color=25D366&labelColor=555555&logo=whatsapp&logoColor=white&style=for-the-badge" alt="WhatsApp" />
   </a>
   <a href="mailto:sandi03riandi@gmail.com">
     <img src="https://img.shields.io/static/v1?label=%20&message=sandi03riandi%40gmail&color=EA4335&labelColor=555555&logo=gmail&logoColor=white&style=for-the-badge" alt="Email" />
   </a>
+</p>
+
+<!-- HOLOGRAM FOOTER -->
+<p align="center">
+  <img src="./assets/hologram-footer.svg?v=1" width="100%" alt="Hologram Footer" />
 </p>
