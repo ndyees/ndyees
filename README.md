@@ -40,8 +40,8 @@
 ### <img src="https://api.iconify.design/lucide/activity.svg?color=%237dcfff" width="20" height="20" alt="" /> GitHub Analytics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ndyees&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ndyees&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ndyees&theme=tokyonight" height="165" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ndyees&theme=tokyonight" height="165" alt="Top Languages" />
 </p>
 
 <p align="left">
