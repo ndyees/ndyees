@@ -1,0 +1,47 @@
+name: Update Profile Animations
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "assets/photos/**"
+      - ".github/scripts/**"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Generate Glitch Hologram Header (5 Photos)
+        run: python .github/scripts/generate_hologram.py
+
+      - name: Generate Contribution Shooter SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ndyees
+        run: python .github/scripts/generate_shooter.py
+
+      - name: Commit & Push Assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hologram-header.svg assets/contribution-shooter.svg
+          git diff --staged --quiet || git commit -m "chore: update hologram banner and contribution shooter"
+          git push
